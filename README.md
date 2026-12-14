@@ -43,8 +43,6 @@ I help businesses get a professional online presence through:
 ![Elementor](https://img.shields.io/badge/Elementor-92003B?style=for-the-badge&logo=elementor&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-> ⚠️ Database badge (MySQL / MongoDB / PostgreSQL যেটা ব্যবহার করেন) নিচের নিয়মে যোগ করুন।
-
 ## 📂 Featured Projects
 
 | Project | Description |
