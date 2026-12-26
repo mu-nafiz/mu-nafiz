@@ -51,7 +51,7 @@ I build websites that **earn trust and turn visitors into inquiries**.
  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nafiz-ai)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/8801540380805)
-[![Instagram](https://img.shields.io/badge/Instagram-25D366?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/mu.nafiz/)
+[![Instagram](https://img.shields.io/badge/Instagram-FD2863?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/mu.nafiz/)
  
 ---
  
